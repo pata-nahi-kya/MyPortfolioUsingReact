@@ -21,7 +21,23 @@
 
   --color-highlight: #f5a623;
   --color-surface: #121212;
+
+  --animate-scroll: scroll 20s linear infinite;
+
+ 
 }
+
+  @keyframes scroll{
+    0%{
+      transform: translateX(0);
+    }
+    100%{
+      transform: translateX(-50%);
+    }
+  }
+
+ 
+
 
 @layer base{
   html{
